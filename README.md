@@ -33,3 +33,7 @@ result = griddata(points, values, xi, method='linear')
 ```bash
 PYTHONPATH=. ./venv/bin/python benchmarks/benchmark.py
 ```
+
+По итогам бенчмарка, scipy оказался быстрее, но при росте размера сетки отношение времени приблажется к 1
+
+Например 200 точек сетка 10000x10000, scipy быстрее в ~1.1 раза, учитывая что scipy очень оптимизирован, - довольно неплохо звучит
